@@ -6,5 +6,7 @@ const router = Router();
 
 router. get("/", bruxoController.listarTodos);
 router. get("/:id", bruxoController.listaUm);
+router.post("/", bruxoController.criar);
+router.delete("/:id", bruxoController.deletar)
 
 export default router;

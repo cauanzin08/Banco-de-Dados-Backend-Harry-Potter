@@ -19,3 +19,21 @@ export const encontreUm = async(id) => {
         where: { id: Number(id) }
     })
 }
+
+export const criar = async (dado) => {
+    return await prisma.bruxo.create({
+        data:{
+            nome: dado.nome,
+            casa: dado.casa,
+            patrono: dado.patrono,
+            varinha: dado.varinha,
+            anoMatricula: dado.anoMatricula
+        }
+    })
+}
+
+export const deletar = async (id) => {
+    return await prisma.bruxo.delete({
+        where: { od: Number(id)}
+    })
+}
